@@ -1,0 +1,27 @@
+.ticker {
+  background: var(--gold);
+  padding: 0.7rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.track {
+  display: inline-flex;
+  animation: ticker 30s linear infinite;
+}
+
+.item {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  padding: 0 2.5rem;
+}
+
+.item:not(:last-child)::after {
+  content: ' ·';
+  color: rgba(0, 0, 0, 0.4);
+  margin-left: 2.5rem;
+}

@@ -1,0 +1,113 @@
+.section {
+  background: var(--charcoal);
+  padding: 7rem 4rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+.intro {
+  margin-top: 1.5rem;
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contactIcon {
+  width: 44px;
+  height: 44px;
+  background: rgba(245, 166, 35, 0.1);
+  border: 1px solid rgba(245, 166, 35, 0.25);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contactIcon svg { width: 20px; height: 20px; color: var(--gold); }
+
+.contactLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.contactValue { font-size: 16px; color: var(--white); font-weight: 500; }
+
+/* Form */
+.form { display: flex; flex-direction: column; gap: 1rem; }
+
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.group { display: flex; flex-direction: column; gap: 6px; }
+
+.label {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.input {
+  background: var(--steel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+  padding: 0.85rem 1rem;
+  font-family: 'Barlow', sans-serif;
+  font-size: 14px;
+  color: var(--white);
+  outline: none;
+  transition: border-color 0.2s;
+  appearance: none;
+}
+
+.input:focus { border-color: var(--gold); }
+.input::placeholder { color: var(--text-muted); }
+
+.textarea { resize: vertical; min-height: 120px; }
+
+.submit {
+  background: var(--gold);
+  color: var(--black);
+  border: none;
+  cursor: pointer;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 1rem 2rem;
+  border-radius: 2px;
+  align-self: flex-start;
+  transition: all 0.2s;
+}
+
+.submit:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+.submit.success {
+  background: #2ecc71;
+  color: #fff;
+  cursor: default;
+  transform: none;
+}

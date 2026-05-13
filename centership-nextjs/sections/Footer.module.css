@@ -1,0 +1,85 @@
+.footer {
+  background: var(--black);
+  border-top: 1px solid rgba(245, 166, 35, 0.1);
+  padding: 4rem;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.brand p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-top: 0.8rem;
+  max-width: 260px;
+}
+
+.brandName {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: 0.05em;
+  color: var(--white);
+}
+
+.brandName span { color: var(--gold); }
+
+.col h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.links a {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.links a:hover { color: var(--gold); }
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.copy { font-size: 12px; color: var(--text-muted); }
+.copy span { color: var(--gold); }
+
+.certs {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.certBadge {
+  background: var(--steel);
+  border: 1px solid rgba(245, 166, 35, 0.2);
+  padding: 0.4rem 0.8rem;
+  border-radius: 2px;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
